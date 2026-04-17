@@ -11,10 +11,10 @@ Profissional de Dados com foco em análise e engenharia de dados. Minha expertis
 
 ### 🚀 O que eu faço
 
-* 📊 *Data Analytics:* Desenvolvimento de dashboards estratégicos e storytelling com Power BI.
-* ⚙️ *Data Engineering:* Construção de pipelines ETL utilizando Pentaho Data Integration (PDI).
-* 🐍 *Automação:* Criação de scripts em Python para processamento de dados e organização de grandes volumes de informação.
-* 🤝 *Comunidade:* Suporte operacional voluntário na comunidade STEM GIRLS.
+* 📊 **Data Analytics:** Desenvolvimento de dashboards estratégicos e storytelling com Power BI.
+* ⚙️ **Data Engineering:** Construção de pipelines ETL utilizando Pentaho Data Integration (PDI).
+* 🐍 **Automação:** Criação de scripts em Python para processamento de dados e organização de grandes volumes de informação.
+* 🤝 **Comunidade:** Suporte operacional voluntário na comunidade STEM GIRLS.
 
 ---
 
@@ -32,8 +32,8 @@ Profissional de Dados com foco em análise e engenharia de dados. Minha expertis
 </p>
 
 #### 🎯 Especialidades e Estudos:
-* *Conhecimentos Consolidados:* ETL/ELT, Data Warehouse, Qualidade de Dados e Modelagem de Dados.
-* *Em constante aprendizado:* Data Lake, Data Lakehouse, Cloud Computing.
+* **Conhecimentos Consolidados:** ETL/ELT, Data Warehouse, Qualidade de Dados e Modelagem de Dados.
+* **Em constante aprendizado:** Data Lake, Data Lakehouse, Cloud Computing.
 
 ---
 
@@ -47,5 +47,5 @@ Profissional de Dados com foco em análise e engenharia de dados. Minha expertis
 ---
 
 ### 🌐 Contato
-* *LinkedIn:* [linkedin.com/in/taianeserpa](https://www.linkedin.com/in/taianeserpa)
-* *Email:* [taianeserpa0818@gmail.com](mailto:taianeserpa0818@gmail.com)
+* **LinkedIn:** [linkedin.com/in/taianeserpa](https://www.linkedin.com/in/taianeserpa)
+* **Email:** [taianeserpa0818@gmail.com](mailto:taianeserpa0818@gmail.com)
